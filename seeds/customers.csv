@@ -1,0 +1,6 @@
+﻿customer_id,full_name,email,country,created_at
+1,Alice Johnson,alice@example.com,FI,2024-10-01
+2,Bob Smith,bob@example.com,SE,2024-10-03
+3,Carla Niemi,carla@example.com,FI,2024-11-12
+4,Daniel Lee,daniel@example.com,DE,2024-11-20
+5,Elena Maki,elena@example.com,FI,2024-12-05
